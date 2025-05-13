@@ -94,7 +94,7 @@
     "vuetify": "^1.5.24",
     "vuex": "^3.0.1",
     "workbox-precaching": "^7.0.0",
-    "workbox-window": "^7.0.0"
+    "workbox-window": "^7.3.0"
   },
   "devDependencies": {
     "@vue/test-utils": "1.0.0-beta.29",
